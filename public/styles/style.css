@@ -1,0 +1,177 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+body { /* página como um todo */
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.header { /* ajustando o header*/
+    border-bottom: 5px solid rgb(2, 179, 179);
+    background-color: black;
+    padding: 0 20px;
+    height: 110px;
+    font-size: 20px;
+}
+
+.header .container { /* arrumando a posição dos itens do header */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+    text-align: center;
+    color: rgb(2, 179, 179);
+    padding-left: 120px;
+}
+
+.navbar { /* Lista dos tópicos */
+    display: flex;
+    list-style: none;
+    color: burlywood;
+    gap: 80px;
+    padding-right: 100px;  
+} 
+
+.navbar a { /* mudando as cores e o tamanho da fonte da lista */
+    color: burlywood;
+    text-decoration: none;  
+    font-size: 20px;
+}
+
+/* banner principal */
+.banner { 
+    background-image: url(/public/assets/imgs/bg-jelly-fish-para-home.png);
+    height: 500px;
+    width: 100%;
+    padding: 160px 0 0 500px;
+}
+
+.banner .container { /* estilizando a parte do texto do banner */
+    height: 10%;
+    width: 15%;
+    color: rgb(236, 236, 236);
+    font-size: 45px;
+}
+
+.banner p { /* deixando o banner escontar no header*/
+    margin: 0;
+}
+
+.banner span { /*mudando os textos em span para bold */
+    font-weight: bold;
+    color: white;
+}
+
+ /* Alterando as boxes */
+.boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.box { /* mudando a direção e posição das box */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 20%;
+    height: 30%;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.box img { /* modificando as imagens */
+    height: 60%;
+    width: 60%;
+    margin: 50px 0 0 0;
+}
+
+.social h4 {
+    font-size: 25px;
+    color: rgba(201, 53, 97, 0.986);
+    margin: 20px 0 5px 0;
+}
+
+
+/* footer */
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(2, 179, 179);
+    color: white;
+    height: 15%;
+    font-size: 20px;
+}
+
+.footer .container {
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+/* Página de login/cadastro */
+.login {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 700px;
+    background-image: url(/public/assets/imgs/bg-jelly-fish-para_outras_pags.png);
+}
+
+.login .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: rgba(201, 53, 97, 0.986);
+    font-size: 25px;
+}
+
+.login h2 {
+    margin: 25px 0 4px 0;
+}
+
+.card {
+    background-color: rgb(194, 192, 189);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.campo span {
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.card.card-login {
+    padding: 0 50px 30px 50px;
+}
+.card.card-cadastro {
+    padding: 0 50px 20px 50px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+}
+
+input {
+    text-align: center;
+    width: 600px;
+    height: 40px;
+    margin: 5px 0 10px 0;
+    border-radius: 10px;
+    border: solid 2px rgb(0, 207, 207);
+    font-size: 18px;
+}
+
+button {
+    border-radius: 7px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    background-color: rgba(201, 53, 97, 0.986);
+    width: 160px;
+    height: 40px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
