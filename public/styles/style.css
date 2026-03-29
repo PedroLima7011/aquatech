@@ -26,7 +26,7 @@ body { /* página como um todo */
     list-style: none;
     color: burlywood;
     gap: 80px;
-    padding-right: 100px;  
+    padding-right: 80px;  
 } 
 
 .navbar a { /* mudando as cores e o tamanho da fonte da lista */
@@ -37,7 +37,7 @@ body { /* página como um todo */
 
 /* banner principal */
 .banner { 
-    background-image: url(/public/assets/imgs/bg-jelly-fish-para-home.png);
+    background-image: url(/public/assets/imgs/bg-jelly-fish-para_outras_pags.png);
     height: 500px;
     width: 100%;
     padding: 160px 0 0 500px;
@@ -175,3 +175,17 @@ button {
     font-size: 18px;
 }
 
+/*Simulador*/
+.simulador {
+    background-image: url(/public/assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    height: 450px;
+    color: white;
+
+}
+
+.simulador .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
